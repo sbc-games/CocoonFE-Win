@@ -1,0 +1,18 @@
+[package]
+name = "cocoon-tools"
+version = "1.0.0"
+edition = "2021"
+publish = false
+description = "Build helpers for the Cocoon Windows port: extract-apk, fix-ctors, package-inputs"
+
+[dependencies]
+crc32fast = "1"
+flate2 = "1"
+regex = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+debug = false
+strip = true
